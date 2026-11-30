@@ -8,30 +8,30 @@ import './entry.css';
 // Para imágenes/vídeos, coloca los archivos en public/regalos/ y escribe, por ejemplo,
 // media: '/regalos/foto-01.jpg' o media: '/regalos/video-01.mp4'.
 const gifts = [
-  { day: 1, title: 'Vela aromática', type: 'text', message: 'Para llenar tus ratitos de calma con un aroma bonito. ❤️' },
-  { day: 2, title: 'Taza bonita', type: 'text', message: 'Una taza nueva para acompañar tus bebidas favoritas.' },
-  { day: 3, title: 'Producto de skincare', type: 'text', message: 'Un pequeño mimo para tu rutina de cuidado.' },
-  { day: 4, title: 'Chocolate especial', type: 'text', message: 'Algo dulce para disfrutar sin ninguna prisa.' },
-  { day: 5, title: 'Carta escrita a mano', type: 'text', message: 'Unas palabras mías para que puedas guardarlas siempre.' },
-  { day: 6, title: 'Pendiente', type: 'text', message: 'Esta sorpresa queda pendiente de elegir. ❤️' },
-  { day: 7, title: 'Calcetines calentitos', type: 'text', message: 'Para que tengas los pies calentitos en los días fríos.' },
-  { day: 8, title: 'Diadema para skincare', type: 'text', message: 'Un accesorio suave para tus momentos de skincare.' },
-  { day: 9, title: 'Pinza bonita para el pelo', type: 'text', message: 'Una pinza nueva para tus peinados de cada día.' },
-  { day: 10, title: 'Foto vuestra impresa', type: 'text', message: 'Un recuerdo nuestro para tener cerquita.' },
-  { day: 11, title: 'Bomba de baño o sales relajantes', type: 'text', message: 'Un baño tranquilo para descansar y desconectar.' },
-  { day: 12, title: 'Manta calentita', type: 'text', message: 'Para acurrucarnos juntos cuando haga frío.' },
-  { day: 13, title: 'Caja de bombones', type: 'text', message: 'Una cajita para compartir... o no. 🍫' },
-  { day: 14, title: 'Entrada para el cine', type: 'text', message: 'Una cita de cine para disfrutar juntos.' },
-  { day: 15, title: 'Otra chocolatina', type: 'text', message: 'Porque un poquito más de chocolate siempre viene bien.' },
-  { day: 16, title: 'Peluche pequeño', type: 'text', message: 'Un compañero blandito para los días de sofá.' },
-  { day: 17, title: 'Libreta pequeña para apuntar cosas', type: 'text', message: 'Para anotar ideas, planes y todos nuestros recuerdos.' },
-  { day: 18, title: 'Cena romántica juntos', type: 'text', message: 'Una cena para compartir una noche especial.' },
-  { day: 19, title: 'Vale por un masaje', type: 'text', message: 'Canjeable por un masaje relajante hecho con mucho cariño.' },
-  { day: 20, title: 'Chocolate caliente en Copenhague — propuesta', type: 'text', message: 'Propuesta: tomar un chocolate caliente juntos en Copenhague. ☕' },
-  { day: 21, title: 'Vale para elegir vuestro próximo plan — propuesta', type: 'text', message: 'Propuesta: tú eliges nuestro próximo plan y lo hacemos juntos.' },
-  { day: 22, title: 'Ramo de rosas', type: 'text', message: 'Un ramo para recordarte lo mucho que te quiero.' },
-  { day: 23, title: 'Pendiente', type: 'text', message: 'Esta sorpresa queda pendiente de elegir. ❤️' },
-  { day: 24, title: 'Calendario personalizado de 2027 con fotos vuestras', type: 'text', message: 'Un calendario lleno de fotos y recuerdos nuestros para acompañarte todo el año.' }
+  { day: 1, title: 'Un poquito de luz para ti', type: 'text', message: 'Hay personas que iluminan cualquier lugar al que llegan. Hoy quería regalarte un poquito de esa luz para que también te acompañe en tus momentos de tranquilidad.' },
+  { day: 2, title: 'Tus pequeños momentos', type: 'text', message: 'Para esos pequeños momentos del día que son todavía mejores cuando los disfrutas con calma. Y, si algún día puedo acompañarte, mucho mejor.' },
+  { day: 3, title: 'Un mimo para ti', type: 'text', message: 'Sé cuánto te gusta cuidarte y dedicarte tiempo. Hoy quiero recordarte que mereces todos esos pequeños mimos que te hacen sentir todavía más bonita.' },
+  { day: 4, title: 'Un caprichito dulce', type: 'text', message: 'Porque la vida está hecha de pequeños placeres, y tú mereces disfrutar de alguno de ellos. Hoy toca endulzarte un poquito el día.' },
+  { day: 5, title: 'Unas palabras que son tuyas', type: 'text', message: 'A veces hay cosas que no digo todo lo que debería. Hoy quería dejarte algo que puedas guardar y volver a leer cuando quieras recordar cuánto significas para mí.' },
+  { day: 6, title: 'Una pequeña aventura navideña', type: 'text', message: 'Hoy no hay un objeto que guardar, sino un recuerdo que crear. Quiero pasear contigo entre luces, descubrir rincones bonitos y disfrutar de la magia de estas fechas.' },
+  { day: 7, title: 'Para los días de frío', type: 'text', message: 'Cuando llegue el frío, quiero que tengas algo que te recuerde a esos abrazos que no siempre puedo darte en cada momento. Que estés calentita, siempre.' },
+  { day: 8, title: 'Tu momento de belleza', type: 'text', message: 'Para cuando te prepares, te cuides y te dediques ese ratito que tanto te gusta. Hoy quiero poner un pequeño detalle en tu rutina.' },
+  { day: 9, title: 'Un detalle para tu pelo', type: 'text', message: 'Hay detalles pequeñitos que consiguen hacerte sonreír. Este es uno de ellos, elegido pensando en ti y en lo guapa que eres.' },
+  { day: 10, title: 'Un instante que quiero guardar', type: 'text', message: 'De todos los momentos que hemos vivido, hay muchos que me gustaría poder detener. Hoy he elegido uno para que nunca se nos olvide lo bonito que es estar juntos.' },
+  { day: 11, title: 'Hoy toca desconectar', type: 'text', message: 'Te mereces un día en el que no tengas que pensar en nada, ni correr, ni preocuparte. Solo parar, respirar y disfrutar de ti.' },
+  { day: 12, title: 'Un abrazo que dura más', type: 'text', message: 'Para esas tardes de sofá, frío y tranquilidad. Ojalá pudiera estar siempre ahí para darte un abrazo, pero hoy te dejo uno que puedes tener contigo.' },
+  { day: 13, title: 'La felicidad viene en pequeñas dosis', type: 'text', message: 'Hoy quería recordarte que no hace falta una gran ocasión para celebrar algo. A veces, basta con un pequeño capricho y una sonrisa tuya.' },
+  { day: 14, title: 'Una historia para compartir', type: 'text', message: 'Hoy nos toca sentarnos, olvidarnos del mundo durante un rato y dejarnos llevar por una historia. Aunque, sinceramente, mi historia favorita sigue siendo la nuestra.' },
+  { day: 15, title: 'Porque nunca sobra un dulce', type: 'text', message: 'Hay días que necesitan un poquito más de dulzura. Y hoy me ha parecido una buena excusa para darte otra pequeña alegría.' },
+  { day: 16, title: 'Un compañero de abrazos', type: 'text', message: 'Para cuando quieras algo suave, achuchable y que te acompañe en tus momentos más tranquilos. Aunque ninguno podrá competir con mis abrazos.' },
+  { day: 17, title: 'Un lugar para tus pensamientos', type: 'text', message: 'Para tus ideas, tus sueños, tus planes y esas cosas que a veces se quedan dando vueltas por tu cabeza. Que aquí puedas guardar un poquito de todo lo que eres.' },
+  { day: 18, title: 'Esta noche, tú y yo', type: 'text', message: 'Hoy quiero que el tiempo vaya despacio. Una mesa para dos, algo rico que compartir y la mejor compañía que podría pedir: tú.' },
+  { day: 19, title: 'Un momento calentito en un lugar especial', type: 'text', message: 'Entre calles bonitas y luces de invierno, quiero compartir contigo algo sencillo, pero que se convierta en uno de esos recuerdos que nos hacen sonreír cuando los pensamos.' },
+  { day: 20, title: 'Hoy te toca dejarte cuidar', type: 'text', message: 'Siempre quiero que estés bien, que descanses y que te sientas querida. Hoy no tienes que hacer nada más que disfrutar y dejar que te mimen un poquito.' },
+  { day: 21, title: 'Hoy toca competir', type: 'text', message: 'Prepárate, porque hoy puede que salgan a la luz tus verdaderas habilidades… o que descubramos quién tiene peor suerte. Lo importante es que las risas están aseguradas.' },
+  { day: 22, title: 'Porque hay cosas que nunca pasan de moda', type: 'text', message: 'Hay gestos que dicen mucho sin necesidad de palabras. Hoy quería recordarte que, si tuviera que volver a elegir, volvería a elegirte a ti.' },
+  { day: 23, title: 'Un último mimo antes de Navidad', type: 'text', message: 'Porque cuidarte también es una forma de quererte. Y yo quiero que nunca te falten motivos para dedicarte un ratito solo para ti.' },
+  { day: 24, title: 'Un año más, contigo', type: 'text', message: 'Este año ha estado lleno de momentos que quiero guardar para siempre. Y si algo deseo para el que viene, es seguir creando recuerdos contigo, llenando cada mes de nuevas historias y nuevas razones para sonreír.' }
 ];
 const holidayIcons = [TreePine, Snowflake, Bell, CandyCane, Gift, Star, Cookie, Flame, WandSparkles, MoonStar, PartyPopper, CircleDashed, Cherry, Heart];
 
@@ -224,7 +224,7 @@ function App() {
         <div className="modal-sparkle">✦</div><div className="modal-kicker">TU SORPRESA DEL DÍA</div>
         <div className="modal-day">{String(selected.day).padStart(2, '0')}</div>
         <h2>{selected.title}</h2>
-        {selected.type === 'image' && selected.media && <img className="gift-media" src={selected.media} alt="Tu recuerdo"/>}
+        {selected.type === 'image' && selected.media && <img className="gift-media" src={selected.media} alt={selected.title}/>}
         {selected.type === 'video' && selected.media && <video className="gift-media" src={selected.media} controls playsInline/>}
         {selected.type === 'text' && <p className="gift-message">{selected.message}</p>}
         {selected.type !== 'text' && selected.message && <p className="gift-message">{selected.message}</p>}

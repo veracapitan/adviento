@@ -65,3 +65,16 @@
 .door-bow i:first-child{left:2px;transform:rotate(25deg)}
 .door-bow i:nth-child(2){right:2px;transform:scaleX(-1) rotate(25deg)}
 .door-bow b{position:absolute;top:4px;left:12px;width:7px;height:7px;border:1px solid #a8834d;border-radius:2px;background:#e6cd91}
+@media(max-width:600px){
+	.grid-calendar{grid-template-columns:repeat(4,minmax(0,1fr));gap:7px}
+	.door{width:100%;min-width:0;min-height:0;aspect-ratio:1 / 1}
+	.door-number{top:7px;left:7px;font-size:18px}
+	.door-icon{width:27px;height:27px}
+	.door-bottom{bottom:5px;padding:2px 3px;font-size:5px;letter-spacing:.6px;white-space:nowrap}
+	.door-lock-badge{top:7px;right:7px;width:10px;height:10px}
+	.door-bow{top:3px;transform:translateX(-50%) scale(.78)}
+	.opened-mark{top:6px;right:7px;font-size:9px}
+	.preview-bar{right:10px;left:10px;justify-content:space-between;gap:8px;padding:9px 11px;border-radius:8px;transform:none}
+	.preview-bar input[type=range]{width:clamp(90px,32vw,150px)}
+	.gift-modal{width:min(100%,430px);padding:34px 22px 24px}
+}
