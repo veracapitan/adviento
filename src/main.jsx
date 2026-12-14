@@ -21,7 +21,7 @@ const gifts = [
   { day: 11, title: 'Hoy toca desconectar', type: 'text', message: 'Te mereces un día en el que no tengas que pensar en nada, ni correr, ni preocuparte. Solo parar, respirar y disfrutar de ti.' },
   { day: 17, title: 'El desayuno de los campeones', type: 'text', message: 'Hoy toca unos de esos desayunos que tanto nos gustan a ambos en el rincón que más nos gusta de barcelona y de tu barrio❤️' },
   { day: 12, title: 'La felicidad viene en pequeñas dosis', type: 'text', message: 'Hoy quería recordarte que no hace falta una gran ocasión para celebrar algo. A veces, basta con un pequeño capricho y una sonrisa tuya.' },
-  { day: 14, title: 'Una historia para compartir', type: 'text', message: 'Hoy nos toca sentarnos, olvidarnos del mundo durante un rato y dejarnos llevar por una historia. Aunque, sinceramente, mi historia favorita sigue siendo la nuestra.' },
+  { day: 14, title: 'Vale por una sesión de manicura', type: 'text', message: 'Sé lo que te encanta ir siempre tan acicalada, por eso la siguiente te invito yo❤️.' },
   { day: 15, title: 'Porque nunca sobra un dulce', type: 'text', message: 'Hay días que necesitan un poquito más de dulzura. Y hoy me ha parecido una buena excusa para darte otra pequeña alegría.' },
   { day: 16, title: 'Un compañero de abrazos', type: 'text', message: 'Para cuando quieras algo suave, achuchable y que te acompañe en tus momentos más tranquilos. Aunque ninguno podrá competir con mis abrazos.' },
   { day: 13, title: 'Un lugar para tus pensamientos', type: 'text', message: 'Para tus ideas, tus sueños, tus planes y esas cosas que a veces se quedan dando vueltas por tu cabeza. Que aquí puedas guardar un poquito de todo lo que eres.' },
